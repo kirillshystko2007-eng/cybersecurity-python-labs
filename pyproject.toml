@@ -1,0 +1,9 @@
+[tool.ruff]
+line-length = 79
+
+[tool.ruff.lint]
+# E, W, F - PEP-8 та помилки; I - імпорти; N - імена; D - docstring; B - баги
+select = ["E", "W", "F", "I", "N", "D", "B"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "pep257"
